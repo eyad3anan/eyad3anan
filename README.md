@@ -53,12 +53,8 @@ I build AI systems that turn data into real decisions, from **medical imaging mo
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=eyad3anan&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues,contribs" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=eyad3anan&theme=tokyonight&hide_border=true&layout=compact&hide=jupyter%20notebook&langs_count=6" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=eyad3anan&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=eyad3anan&theme=tokyonight&hide_border=true&layout=compact&hide=jupyter%20notebook&langs_count=4&card_width=320" alt="Top languages"/>
+  <img height="180" src="https://streak-stats.demolab.com/?user=eyad3anan&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
 ## 🐍 Contribution Snake
