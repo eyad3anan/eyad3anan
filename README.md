@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/eyadabouromia"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:eyad.ananabed@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=eyad3anan&style=for-the-badge&color=blueviolet&label=Profile+Views" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=eyad3anan&style=for-the-badge&color=0e75b6&label=Profile+Views" alt="Profile views"/>
 </p>
 
 ---
@@ -65,12 +65,12 @@ I build AI systems that turn data into real decisions, from **medical imaging mo
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=eyad3anan&theme=radical&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=eyad3anan&theme=radical&layout=compact" alt="Top languages"/>
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=eyad3anan&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=eyad3anan&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=eyad3anan&theme=radical" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com/?user=eyad3anan&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
 ---
